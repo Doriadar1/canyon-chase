@@ -1,0 +1,12 @@
+node_modules/
+source/game/public/
+source/game/dist/
+source/scans/
+source/review/
+source/build/pylib/
+source/build/*.blend*
+source/build/*.npz
+source/build/*.bin
+source/build/*.json
+source/*.html
+__pycache__/
